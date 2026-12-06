@@ -18,6 +18,28 @@ Segment an e-commerce company's customers into distinct groups based on their pu
 6. Visualise and profile the clusters
 7. Recommend a marketing action for each segment
 
+## Visualisations
+
+**RFM distributions (before and after log transform)**
+
+![RFM distributions](rfm_distributions.png)
+
+**Elbow Method**
+
+![Elbow Method](elbow_method.png)
+
+**Silhouette Score**
+
+![Silhouette Score](silhouette_score.png)
+
+**Clusters (Recency vs Monetary and Frequency vs Monetary)**
+
+![Cluster scatter plots](cluster_scatter.png)
+
+**Number of customers per segment**
+
+![Customers per segment](cluster_sizes.png)
+
 ## Key Results
 After cleaning, 4,338 customers remained.
 
@@ -30,15 +52,15 @@ After cleaning, 4,338 customers remained.
 
 ## Files
 - `Customer_Segmentation.ipynb`: full analysis
-- `Online_Retail.xlsx`: original dataset
-- `online_retail.csv`: CSV version used by the notebook
+- `Online Retail.xlsx`: original dataset
+- PNG files: plots saved from the notebook
 
 ## How to Run
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter openpyxl
 jupyter notebook Customer_Segmentation.ipynb
 ```
-The notebook reads `online_retail.csv`. If you only have the Excel file, uncomment the first code cell to create it.
+The notebook reads `online_retail.csv`. To create it from the Excel file, uncomment and run the first code cell (Data Preparation). Place `Online Retail.xlsx` in the same folder as the notebook.
 
 ## Tech Stack
-Python, pandas,scikit-learn (KMeans), matplotlib, seaborn, Jupyter Notebook
+Python, pandas, NumPy, scikit-learn (KMeans), matplotlib, seaborn, Jupyter Notebook
